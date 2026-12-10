@@ -24,3 +24,5 @@ autopush.bat
 
 ExtensionCache/
 /settings
+
+.env
